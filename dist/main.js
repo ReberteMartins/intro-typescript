@@ -4,4 +4,5 @@ exports.multiply = multiply;
 function multiply(a, b) {
     return a * b;
 }
-console.log(multiply(2, 5));
+console.log(multiply(2, 15));
+//# sourceMappingURL=main.js.map
